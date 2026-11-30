@@ -7,15 +7,20 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: "dreaming-outloud-sans", sans-serif;
-    color: #1B1B1B;
-    background-color: #ffffff;
-    font-size: 24px;
-    line-height: 1.5;
-    font-style: italic;
-}
 
+
+
+body {
+    font-family: "Instrument Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 18px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: -0.54px;
+    line-height: 23.4px;
+    font-variation-settings: "wdth" 100;
+    color: rgb(118, 118, 118);
+}
 
 
 /* -----------------------
@@ -27,6 +32,8 @@ h1 {
     font-weight: normal;
     text-align: center;
     font-style: italic;
+    color: #1B1B1B;
+    line-height: 1.2;
 }
 
 .bigger-text {
@@ -34,6 +41,7 @@ h1 {
     font-size: 30pt;
     font-weight: normal;
     text-align: center;
+    line-height: 1.2;
 }
 
 p, li, a, figcaption, caption {
@@ -76,7 +84,7 @@ header {
 }
 
 /* -----------------------
-   HOMEPAGE GRID (UNCHANGED)
+   HOMEPAGE GRID 
 ------------------------ */
 .homepage-grid {
     display: grid;
@@ -121,6 +129,54 @@ header {
     width: 100%;
     height: auto;
     display: block;
+}
+
+.about-image {
+    display: grid;
+    grid-template-columns: 600px 420px;
+    gap: 60px;
+    max-width: 2000px;
+    padding-left: 6em;
+    padding-right: 6em;
+    padding-bottom: 60px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* -----------------------
+   HUGE IMAGE
+------------------------ */
+
+
+.huge-image {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding-bottom: 80px;
+    max-width: 2000px;
+    padding-left: 3em;
+    padding-right: 3em;
+}
+
+.huge-image img,
+.huge-image video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.huge-image .caption {
+    max-width: 50vw;
+    margin-top: 1.5em;
 }
 
 
@@ -169,6 +225,7 @@ header {
     max-width: 1100px;
     margin-left: auto;
     margin-right: auto;
+    line-height: 1.2;
 }
 
 /* -----------------------
@@ -234,7 +291,19 @@ footer {
         gap: 0.5em;
     }
 
+    .about-image {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 1.5em;
+    }
+
     .vertical-page-image {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 1.5em;
+    }
+
+    .about-image {
         grid-template-columns: 1fr;
         gap: 20px;
         padding: 0 1.5em;
@@ -243,6 +312,16 @@ footer {
     .vertical-page-image figcaption {
         font-size: 16px;
         max-width: 100%;
+    }
+
+   
+    .huge-image {
+      padding: 0 0 40px;
+    }
+
+    .huge-image .caption {
+      max-width: 100%;
+      padding: 0 0.5em;
     }
 
     header {
