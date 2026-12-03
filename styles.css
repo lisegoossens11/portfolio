@@ -314,12 +314,32 @@ footer {
         max-width: 100%;
     }
 
-   
+
+
     .huge-image {
-      padding: 0 0 40px;
+        width: 100%;
+        padding: 0 0 40px;
+        align-items: stretch;
+        gap: 0;
     }
 
-   
+    .huge-image .media {
+        width: 100%;
+    }
+
+    .huge-image .media img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .huge-image .caption {
+        width: auto;
+        max-width: none;
+        margin: 1.5em 1.2em 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
 
     header {
         padding-left: 0;
